@@ -11,7 +11,8 @@
 ```yaml
 name: Amine IYOUBI
 location: Morocco
-education: Bachelor's in Cybersecurity & Artificial Intelligence (in progress)
+education: Bachelor's in Cybersecurity & Artificial Intelligence (2026–present)
+institution: EST Laâyoune — Smara Centre
 background: Full-Stack Web Development & IT Operations
 team: 0x3
 focus: [Software Engineering, Cybersecurity, Artificial Intelligence]
@@ -25,9 +26,9 @@ I started by building web applications. Working in IT operations taught me how r
 
 | CYBERSECURITY | ARTIFICIAL INTELLIGENCE | SOFTWARE ENGINEERING |
 | :--- | :--- | :--- |
-| Linux & networking | Python & data analysis | Full-stack applications |
+| Linux, networking & Wi-Fi security | Python & data analysis | Full-stack applications |
 | TCP/IP, VLANs & RADIUS | Machine learning fundamentals | REST APIs & databases |
-| System and network security | Intelligent detection systems | Clean, maintainable code |
+| Penetration testing fundamentals | Intelligent detection systems | Clean, maintainable code |
 | Cisco Packet Tracer labs | Model training & evaluation | Git & deployment |
 
 ## `03 / technical arsenal`
@@ -39,6 +40,7 @@ I started by building web applications. Working in IT operations taught me how r
 ![JavaScript](https://img.shields.io/badge/JavaScript-171E1A?style=flat-square&logo=javascript&logoColor=A3FF67)
 ![TypeScript](https://img.shields.io/badge/TypeScript-171E1A?style=flat-square&logo=typescript&logoColor=A3FF67)
 ![PHP](https://img.shields.io/badge/PHP-171E1A?style=flat-square&logo=php&logoColor=A3FF67)
+![Java](https://img.shields.io/badge/Java-171E1A?style=flat-square&logoColor=A3FF67)
 ![SQL](https://img.shields.io/badge/SQL-171E1A?style=flat-square&logo=sqlite&logoColor=A3FF67)
 ![Bash](https://img.shields.io/badge/Bash-171E1A?style=flat-square&logo=gnubash&logoColor=A3FF67)
 
@@ -51,6 +53,8 @@ I started by building web applications. Working in IT operations taught me how r
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-171E1A?style=flat-square&logo=tailwindcss&logoColor=A3FF67)
 ![MySQL](https://img.shields.io/badge/MySQL-171E1A?style=flat-square&logo=mysql&logoColor=A3FF67)
 ![SQLite](https://img.shields.io/badge/SQLite-171E1A?style=flat-square&logo=sqlite&logoColor=A3FF67)
+![MongoDB](https://img.shields.io/badge/MongoDB-171E1A?style=flat-square&logo=mongodb&logoColor=A3FF67)
+![WordPress](https://img.shields.io/badge/WordPress-171E1A?style=flat-square&logo=wordpress&logoColor=A3FF67)
 
 **Systems, security & AI — actively exploring**
 
@@ -66,9 +70,18 @@ I started by building web applications. Working in IT operations taught me how r
 
 ### AmanRoad // Team 0x3
 
-**Road safety beyond mobile coverage** · Research & prototype
+**Road safety beyond mobile coverage** · Academic prototype · Nov 2026 – present
 
-Exploring solar-powered roadside nodes that communicate over LoRa, flag overdue vehicles and warn drivers about low visibility on desert roads around Smara.
+`LoRa` `Raspberry Pi` `AES-128` `IoT` `Embedded Systems`
+
+A distributed road-safety system designed for desert routes where mobile coverage is unreliable.
+
+- Solar-powered roadside nodes detect passing vehicle plates and relay information over LoRa.
+- An overdue vehicle triggers a proposed alert identifying the relevant road segment; planned stops can update the expected arrival time.
+- Sandstorm detection activates roadside LED warnings for approaching drivers.
+- The security design includes AES-128 encryption, message authentication and sequence numbers to help protect against forged and replayed alerts.
+
+The system is currently a team project and simulation, not a deployed emergency service.
 
 [![AmanRoad road safety simulation](./assets/amanroad.webp)](https://iyoubi-amine.vercel.app/projects/amanroad.mp4)
 
@@ -79,7 +92,7 @@ Exploring solar-powered roadside nodes that communicate over LoRa, flag overdue 
 <td width="50%" valign="top">
 <a href="https://github.com/AMINE-d202/Scholify"><img src="./assets/scholify.webp" alt="Scholify preview"></a>
 <h3>Scholify</h3>
-<p>School management platform for student records, attendance and timetables.</p>
+<p>School management platform with separate teacher and administrator interfaces for student records, attendance and timetables.</p>
 <code>Laravel</code> <code>MySQL</code>
 <p><a href="https://github.com/AMINE-d202/Scholify">Source ↗</a></p>
 </td>
@@ -99,7 +112,7 @@ Exploring solar-powered roadside nodes that communicate over LoRa, flag overdue 
 | Project | Description |
 | :--- | :--- |
 | [Maintenance System](https://github.com/im-IYOUBI/maintenance-system) | Maintenance request management system using Laravel and Filament. |
-| [ABTAL Gym](https://github.com/AMINE-d202/LravelGym) | Memberships, subscriptions and workout management. |
+| [ABTAL Gym](https://github.com/AMINE-d202/LravelGym) | Admin dashboard, subscriptions, workout plans, schedules, authentication and PDF reports. |
 | [RestoManager](https://github.com/AMINE-d202/resto) | Restaurant orders and reservations. |
 | [AutoParts Store](https://github.com/AMINE-d202/JSpj) | Vanilla JavaScript car parts storefront. [Live demo ↗](https://auto-parts-delta.vercel.app/) |
 | CozmicClean | AI image-processing SaaS experiment exploring background removal and image inpainting. |
@@ -110,14 +123,16 @@ Exploring solar-powered roadside nodes that communicate over LoRa, flag overdue 
 
 | Period | Journey |
 | :--- | :--- |
-| **2026 — present** | Bachelor's in Cybersecurity & Artificial Intelligence |
-| **2025 — 2026** | IT Technician · C1.Net / Azura Group — IP cameras, NVRs, servers, network troubleshooting and Wisenet SSM |
-| **2025** | 1337 Coding Piscine · Khouribga — C, shell scripting and peer-to-peer problem solving |
-| **2025** | Full-Stack Development Intern · Mandi Tech Info |
+| **2026 — present** | Bachelor's in Cybersecurity & Artificial Intelligence · EST Laâyoune, Smara Centre |
+| **Sep 2025 — Jun 2026** | IT Technician · C1.Net (Azura), Agadir — IP camera and server monitoring, network health checks, switch-port testing and incident troubleshooting |
+| **Aug 2025** | 1337 Coding Piscine · Khouribga — C, shell scripting and peer-to-peer problem solving |
+| **Jan — Jul 2025** | Full-Stack Developer Intern · Mandi Tech Info, Marrakech — WordPress customization, PHP/JS debugging and Google Tag Manager integration |
 | **2024** | Back-End Development Intern · ABTAL Gym |
-| **2022 — 2024** | Specialized Technician Diploma · Digital Development — Full-Stack Web |
+| **2022 — 2024** | Specialized Technician Diploma · Digital Development — Full-Stack Web · ISTA NTIC Guelmim |
 
 ## `06 / github activity`
+
+**Languages:** Arabic (native) · English (advanced) · French (intermediate)
 
 <div align="center">
 
