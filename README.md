@@ -1,50 +1,52 @@
-<p align="center">
-  <a href="https://iyoubi-amine.vercel.app/">
-    <img src="https://iyoubi-amine.vercel.app/og-image.png" width="840" alt="Amine Iyoubi · Cybersecurity &amp; AI student · Full-stack developer">
-  </a>
-</p>
+![A chartreuse light trail winding across a dark desert landscape](./assets/profile-cover.webp)
 
-<p align="center">
-  <a href="https://iyoubi-amine.vercel.app/"><strong>Portfolio ↗</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/amine-iyoubi/"><strong>LinkedIn ↗</strong></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:it.iyoubi.amine@gmail.com"><strong>Email ↗</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/im-IYOUBI?tab=repositories"><strong>Repositories ↗</strong></a>
-</p>
+# Amine Iyoubi
 
-I’m **Amine Iyoubi**, a full-stack developer from **Agadir, Morocco**. I build web apps with **Laravel, Vue, and React** and study **cybersecurity and AI**. At C1.Net, I troubleshot IP cameras, recorders, and servers in a production IT environment.
+**Full-stack developer · Cybersecurity & AI student**  
+Agadir, Morocco
 
-## `~/projects`
+[**Portfolio ↗**](https://iyoubi-amine.vercel.app/) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/amine-iyoubi/) &nbsp;·&nbsp; [Email ↗](mailto:it.iyoubi.amine@gmail.com)
 
-### AmanRoad · Team 0x3
+## Selected work
 
-A road-safety project for stretches of desert road around Smara with limited mobile coverage. We’re exploring how solar-powered roadside nodes can use LoRa to track overdue vehicles and warn drivers about low visibility.
+### AmanRoad
 
-<a href="https://iyoubi-amine.vercel.app/projects/amanroad.mp4">
-  <img src="https://iyoubi-amine.vercel.app/projects/amanroad.webp" width="720" alt="AmanRoad simulation showing solar-powered roadside nodes relaying a vehicle’s updated expected arrival time">
-</a>
+**Road safety beyond mobile coverage** · A team 0x3 project
 
-[Watch the simulation ↗](https://iyoubi-amine.vercel.app/projects/amanroad.mp4) · [More about AmanRoad ↗](https://iyoubi-amine.vercel.app/#projects)
+We’re exploring how solar-powered roadside nodes could use LoRa to flag overdue vehicles and warn drivers about low visibility on the desert roads around Smara.
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Scholify](https://github.com/AMINE-d202/Scholify) | School administration for teachers, students, attendance, and timetables. | Laravel |
-| [ABTAL Gym](https://github.com/AMINE-d202/LravelGym) | Staff dashboard for memberships, subscriptions, and workout plans. | Laravel · Vue |
-| [CosmicWear](https://github.com/AMINE-d202/reactwear) | Responsive clothing storefront with product filtering. [Live demo ↗](https://cosmicwear.vercel.app/) | React |
+[![AmanRoad simulation showing roadside nodes relaying a vehicle’s updated arrival time](./assets/amanroad.webp)](https://iyoubi-amine.vercel.app/projects/amanroad.mp4)
+
+[**Watch the simulation ↗**](https://iyoubi-amine.vercel.app/projects/amanroad.mp4) &nbsp;·&nbsp; [Project details ↗](https://iyoubi-amine.vercel.app/#projects)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AMINE-d202/Scholify"><img src="./assets/scholify.webp" alt="Scholify homepage"></a>
+      <h3>Scholify</h3>
+      <p>A Laravel app for student records, attendance, and timetables.</p>
+      <a href="https://github.com/AMINE-d202/Scholify">Source ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://cosmicwear.vercel.app/"><img src="./assets/cosmicwear.webp" alt="CosmicWear fashion storefront"></a>
+      <h3>CosmicWear</h3>
+      <p>A React storefront with product filtering and a responsive layout.</p>
+      <a href="https://cosmicwear.vercel.app/">Live demo ↗</a> · <a href="https://github.com/AMINE-d202/reactwear">Source ↗</a>
+    </td>
+  </tr>
+</table>
 
 <details>
   <summary>More projects</summary>
 
+- [ABTAL Gym](https://github.com/AMINE-d202/LravelGym) · A Laravel and Vue dashboard for memberships, subscriptions, and workout plans.
 - [RestoManager](https://github.com/AMINE-d202/resto) · A Laravel app for restaurant orders and reservations.
 - [AutoParts Store](https://github.com/AMINE-d202/JSpj) · A car parts storefront built with vanilla JavaScript, HTML, and CSS. [Live demo ↗](https://auto-parts-delta.vercel.app/)
 
 </details>
 
-## `~/toolkit`
+## About me
 
-- **Build with** `PHP` · `Laravel` · `JavaScript` · `Vue` · `React` · `MySQL`
-- **Also used** `Node.js` · `SQLite` · `MongoDB` · `Figma`
-- **Tools** `Git` · `Linux` · `SSH`
-- **Learning** secure software development, networking, and machine learning with Python
+I build web apps with Laravel, Vue, and React. At C1.Net, I troubleshot IP cameras, recorders, and servers. I’m currently studying secure software development, networking, and machine learning with Python.
+
+`Laravel` `PHP` `Vue` `React` `JavaScript` `MySQL` `Linux` `Git`
