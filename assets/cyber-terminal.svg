@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" role="img" aria-labelledby="title desc">
+<title id="title">Amine IYOUBI — Cybersecurity and Artificial Intelligence</title>
+<desc id="desc">A dark terminal interface with green accents, a circuit grid, and the developer's name and current studies.</desc>
+<defs>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#25372c" stroke-width="1" opacity=".55"/></pattern>
+  <linearGradient id="fade" x1="0" x2="1"><stop stop-color="#090d0c"/><stop offset=".61" stop-color="#090d0c" stop-opacity=".96"/><stop offset="1" stop-color="#090d0c" stop-opacity=".15"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="1098" height="328" rx="16" fill="#090d0c" stroke="#34443a" stroke-width="2"/>
+<rect x="2" y="2" width="1096" height="42" rx="14" fill="#171e1a"/>
+<path d="M2 44H1098" stroke="#34443a"/>
+<circle cx="24" cy="23" r="5" fill="#f27777"/><circle cx="42" cy="23" r="5" fill="#e5c76d"/><circle cx="60" cy="23" r="5" fill="#a3ff67"/>
+<g font-family="monospace" font-size="13" fill="#a4b3a7"><text x="550" y="28" text-anchor="middle">amine@workspace: ~</text><text x="1074" y="28" text-anchor="end" fill="#a3ff67">● ONLINE</text></g>
+<rect x="675" y="45" width="423" height="283" fill="url(#grid)"/>
+<rect x="620" y="45" width="478" height="283" fill="url(#fade)"/>
+<g fill="none" stroke="#83f65a" stroke-width="1.6" opacity=".48"><path d="M800 89h58l23 23h73l23-23h85"/><path d="M771 256h67l29-29h106l29 29h60"/><path d="M1043 118v37l-24 24v46"/><path d="M795 132v35l30 30v42"/></g>
+<g fill="#a3ff67"><circle cx="800" cy="89" r="3"/><circle cx="1062" cy="89" r="3"/><circle cx="771" cy="256" r="3"/><circle cx="1062" cy="256" r="3"/></g>
+<g transform="translate(858 121)" fill="none" stroke="#a3ff67" stroke-linecap="square" stroke-linejoin="round" stroke-width="5"><path d="M42 0L84 15v33c0 25-17 42-42 54C17 90 0 73 0 48V15Z" opacity=".9"/><path d="M28 35l-13 13 13 13M56 35l13 13-13 13M47 32L37 64" stroke-width="4"/></g>
+<g font-family="monospace">
+<text x="45" y="83" font-size="16" fill="#a3ff67">~/profile $ <tspan fill="#d9e3da">whoami</tspan></text>
+<text x="43" y="150" font-size="60" font-weight="700" fill="#f1f5f2" letter-spacing="-3">Amine <tspan fill="#a3ff67">IYOUBI</tspan></text>
+<text x="46" y="189" font-size="19" fill="#e0e9e1">Bachelor's Student | Cybersecurity &amp; AI</text>
+<text x="46" y="220" font-size="17" fill="#a4b3a7">Full-stack developer · Morocco</text>
+<path d="M46 241H665" stroke="#34443a"/>
+<text x="46" y="270" font-size="15" fill="#a3ff67">[ BUILD ]</text><text x="173" y="270" font-size="15" fill="#a3ff67">[ SECURE ]</text><text x="315" y="270" font-size="15" fill="#a3ff67">[ LEARN ]</text>
+<text x="46" y="303" font-size="14" fill="#a4b3a7">~/next $</text><rect x="130" y="289" width="9" height="17" fill="#a3ff67"/>
+<text x="1070" y="303" text-anchor="end" font-size="12" fill="#789083">DEV / SEC / AI</text>
+</g></svg>
